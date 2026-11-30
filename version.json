@@ -1,7 +1,7 @@
 {
-  "version": "2.1.2",
+  "version": "2.1.3",
   "min_version": "2.0.0",
-  "release_date": "2026-11-27",
-  "changelog": "Novidades PRO v2.1.2: Manutenção Direta Canon MegaTank/PIXMA 100% reescrita e validada fisicamente na Canon G3000 (protocolo oficial IVEC StartJob + ModeShift + BJL puro com leitura de confirmação da placa para Verificação de Bicos @TestPrint=NozzleCheck, Limpeza Normal @Cleaning=1ALL e Limpeza Profunda @Cleaning=2ALL) + NOVO botão de Limpeza do Sistema / Fluxo de Tinta (@Cleaning=4ALL) com aviso de segurança.",
+  "release_date": "2026-11-30",
+  "changelog": "Novidades PRO v2.1.3: Perfil 🎨 Qualidade & Banding (CMYK, Degradês & Alinhamento) adicionado diretamente na Bancada de Teste de Estresse (Loop Programado) com dados do laudo personalizáveis + Botão de 1 clique (Ocultar / Mostrar) nos blocos 'Testes de Impressão & Calibração' e 'Manutenção, Fila & Sistema Windows' na tela principal, com memória automática salva entre reinicializações.",
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
 }
