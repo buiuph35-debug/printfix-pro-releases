@@ -1,7 +1,7 @@
 {
-  "version": "2.2.5",
+  "version": "2.2.6",
   "min_version": "2.0.0",
   "release_date": "2026-12-04",
-  "changelog": "PrintFix Pro v2.2.5 — Super Atualização: (1) Novo Kit Laser Color Pro (4 folhas fotográficas A4 em 300 DPI + cabeçalhos claros de alta nitidez + PDF pronto de 4 páginas). (2) Destravar Spooler reforçado + Reparo Inteligente de Fila/Driver: corrige Samsung 0x80004005/Easy Eco (winprint/RAW) e protege HP Host-Based (P1005/P1102w/M1005/1020) restaurando HP*PrintProc + Bidirecional sem falsos positivos. (3) Resgate multi-USB listando todas as impressoras presas em 'Não Especificado' com botão individual + correção do nome real HP/Samsung (ex.: HP Laser MFP 432). (4) Abertura WebView2 blindada (45s + auto-retry em cache limpo) e nova identidade visual 3D Royal Navy.",
+  "changelog": "PrintFix Pro v2.2.6 — Correção Windows 11 & Ícone 3D: (1) Layout responsivo redesenhado com Container Queries para telas Windows 11 com escala 125%/150% e notebooks (elimina sobreposição no topo 'PrintFix Pro / Buscar', fim do título vertical em 5 linhas nos painéis e botões de Testes 100% legíveis sem cortes). (2) Sincronização automática do novo ícone 3D Royal Navy nos atalhos da Área de Trabalho, Menu Iniciar, barra de título e barra de tarefas após Auto-Update (limpa o cache antigo do Explorer). (3) Sincronização automática de novos PDFs oficiais (Kit Laser Color Pro) em Testes-PDF após Auto-Update.",
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
 }
