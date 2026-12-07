@@ -1,25 +1,25 @@
 {
-  "version": "2.2.8",
+  "version": "2.3.0",
   "min_version": "2.0.0",
   "release_date": "2026-12-07",
-  "size_mb": 29.0,
-  "headline": "Auto-Update blindado contra erro de DNS/rede + fallback api.github.com (~29 MB)",
-  "changelog": "PrintFix Pro v2.2.8 — Atualização Blindada & Auto-Update Leve (29.0 MB): (1) Corrigido o falso aviso de \"versão mais recente\" quando o PC está offline ou com erro de DNS (Errno 11001) — agora mostra alerta real de conexão. (2) Fallback automático para a API oficial do GitHub (api.github.com) se a rede bloquear raw.githubusercontent.com. (3) Checagem silenciosa periódica a cada 20 minutos com o app aberto, mantendo o executável 3x mais leve e o changelog visual.",
+  "size_mb": 29.1,
+  "headline": "Novo Laudo Técnico em PDF A4 com Logo da Assistência, prévia ao vivo e envio pelo WhatsApp",
+  "changelog": "PrintFix Pro v2.3.0 — Laudo Técnico em PDF com Logo (29.1 MB): (1) Novo gerador de Laudo Técnico em PDF A4 com logo da sua assistência, nº de OS automático, dados do cliente/impressora, níveis SNMP, checklist de bancada e assinaturas. (2) Prévia A4 ao vivo + memória permanente de Logo, WhatsApp e endereço em Licença & Config. (3) Impressão direta, salvamento automático em PrintFix-PDFs-Salvos e botão Salvar + WhatsApp com resumo da OS pronto.",
   "changelog_items": [
     {
-      "type": "fix",
-      "title": "Aviso real de falha de internet ou DNS (sem falso positivo)",
-      "desc": "Quando o PC está offline ou com erro de DNS (Errno 11001), exibe alerta claro de conexão em vez de dizer \"versão mais recente\"."
+      "type": "new",
+      "title": "Laudo Técnico Profissional em PDF A4 com Logo da Assistência",
+      "desc": "Gere laudos executivos com sua logo, nº de OS automático, dados do cliente/equipamento, contador e níveis SNMP, checklist de testes, garantia e assinaturas."
+    },
+    {
+      "type": "ui",
+      "title": "Prévia A4 ao vivo + cadastro permanente de Logo e WhatsApp",
+      "desc": "Veja a folha pronta em tempo real antes de salvar ou imprimir; cadastre logo (PNG/JPG/WebP), WhatsApp e endereço uma única vez."
     },
     {
       "type": "perf",
-      "title": "Fallback automático via api.github.com + Auto-Update leve",
-      "desc": "Se alguma rede bloquear raw.githubusercontent.com, consulta automaticamente api.github.com; download leve de ~29,0 MB com progresso real."
-    },
-    {
-      "type": "new",
-      "title": "Verificação silenciosa periódica (a cada 20 min)",
-      "desc": "Detecta novas versões automaticamente mesmo quando o PrintFix Pro fica aberto o dia inteiro na bancada."
+      "title": "Salvar, Imprimir e Enviar no WhatsApp em 1 clique",
+      "desc": "PDF leve (~350 KB) salvo em PrintFix-PDFs-Salvos, impressão direta e atalho WhatsApp com resumo da OS; download do app em ~29,1 MB."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
