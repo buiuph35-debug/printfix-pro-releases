@@ -1,25 +1,30 @@
 {
-  "version": "2.3.1",
+  "version": "2.4.0",
   "min_version": "2.0.0",
   "release_date": "2026-12-07",
-  "size_mb": 29.1,
-  "headline": "Modo Orçamento inteligente com valores R$, folha limpa sem blocos vazios e pasta personalizada",
-  "changelog": "PrintFix Pro v2.3.1 — Modo Orçamento Inteligente & Pasta Própria (29.1 MB): (1) Em Orçamento, oculta blocos vazios de Serviços/Observações, troca título para ORÇAMENTO & DIAGNÓSTICO TÉCNICO, ajusta validade e assinatura para Aprovação do Cliente. (2) Nova tabela opcional de Peças & Serviços com cálculo automático do Valor Total (R$) na folha A4 e no resumo WhatsApp. (3) Pasta separada e personalizável para Orçamentos (Documentos\\PrintFix-Orcamentos ou qualquer pasta escolhida) + checklist opcional \"Só marcados\" e alturas dinâmicas.",
+  "size_mb": 29.3,
+  "headline": "Histórico de OS (Orçamento → Laudo em 1 clique), Catálogo Rápido, Desconto/Condições e QR Code Offline (WhatsApp/Pix)",
+  "changelog": "PrintFix Pro v2.4.0 — Central Comercial de Orçamentos & Laudos (29.3 MB): (1) Histórico pesquisável de OS com botão ✅ Converter Orçamento → Laudo em 1 clique puxando cliente, OS, impressora e serviços automaticamente. (2) Catálogo Rápido de Serviços & Preços Favoritos personalizável para inserir itens em 1 clique. (3) Desconto (R$ ou %), Forma de Pagamento e Prazo de Entrega opcionais no Orçamento. (4) QR Code 100% offline no rodapé do PDF para Aprovação no WhatsApp ou Pagamento via Pix (BR Code padrão Banco Central).",
   "changelog_items": [
     {
       "type": "new",
-      "title": "Modo Orçamento inteligente (sem blocos vazios nem textos inventados)",
-      "desc": "Em Orçamento, muda título para ORÇAMENTO & DIAGNÓSTICO TÉCNICO, oculta Serviços/Observações vazios, ajusta validade (7 dias) e assinatura para Aprovação do Cliente."
+      "title": "Histórico pesquisável de OS + Converter Orçamento → Laudo em 1 clique",
+      "desc": "Pesquise orçamentos e laudos por OS, cliente ou impressora e converta um orçamento aprovado em Laudo Final de entrega em 1 clique sem redigitar nada."
     },
     {
       "type": "new",
-      "title": "Tabela de Peças & Serviços com Valor Total (R$)",
-      "desc": "Lance itens com quantidade e valor unitário com soma automática destacada no PDF A4 e no resumo pronto para WhatsApp."
+      "title": "Catálogo Rápido de Serviços & Preços Favoritos (editável)",
+      "desc": "Botões prontos e personalizáveis (Ajuste Mecânico, Cabeçote, Pick-up Roller, Fusor, Driver/Rede) para montar orçamentos no balcão em segundos."
     },
     {
-      "type": "perf",
-      "title": "Pasta separada e personalizável para Orçamentos + PDF mais limpo",
-      "desc": "Salva orçamentos em Documentos\\PrintFix-Orcamentos (ou na pasta que você escolher), com checklist \"Só marcados\", alturas dinâmicas e sem traços vazios."
+      "type": "new",
+      "title": "Desconto (R$ ou %), Forma de Pagamento e Prazo de Entrega",
+      "desc": "Campos opcionais no orçamento com cálculo automático (Subtotal − Desconto = Total) exibidos de forma limpa no PDF apenas quando preenchidos."
+    },
+    {
+      "type": "new",
+      "title": "QR Code 100% offline no rodapé (WhatsApp ou Pix BR Code)",
+      "desc": "O cliente aponta a câmera do celular para aprovar a OS direto no seu WhatsApp ou pagar via Pix Copia e Cola com sua chave e valor já preenchidos."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
