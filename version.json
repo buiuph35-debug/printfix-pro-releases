@@ -1,25 +1,25 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "min_version": "2.0.0",
   "release_date": "2026-12-07",
   "size_mb": 29.1,
-  "headline": "Novo Laudo Técnico em PDF A4 com Logo da Assistência, prévia ao vivo e envio pelo WhatsApp",
-  "changelog": "PrintFix Pro v2.3.0 — Laudo Técnico em PDF com Logo (29.1 MB): (1) Novo gerador de Laudo Técnico em PDF A4 com logo da sua assistência, nº de OS automático, dados do cliente/impressora, níveis SNMP, checklist de bancada e assinaturas. (2) Prévia A4 ao vivo + memória permanente de Logo, WhatsApp e endereço em Licença & Config. (3) Impressão direta, salvamento automático em PrintFix-PDFs-Salvos e botão Salvar + WhatsApp com resumo da OS pronto.",
+  "headline": "Modo Orçamento inteligente com valores R$, folha limpa sem blocos vazios e pasta personalizada",
+  "changelog": "PrintFix Pro v2.3.1 — Modo Orçamento Inteligente & Pasta Própria (29.1 MB): (1) Em Orçamento, oculta blocos vazios de Serviços/Observações, troca título para ORÇAMENTO & DIAGNÓSTICO TÉCNICO, ajusta validade e assinatura para Aprovação do Cliente. (2) Nova tabela opcional de Peças & Serviços com cálculo automático do Valor Total (R$) na folha A4 e no resumo WhatsApp. (3) Pasta separada e personalizável para Orçamentos (Documentos\\PrintFix-Orcamentos ou qualquer pasta escolhida) + checklist opcional \"Só marcados\" e alturas dinâmicas.",
   "changelog_items": [
     {
       "type": "new",
-      "title": "Laudo Técnico Profissional em PDF A4 com Logo da Assistência",
-      "desc": "Gere laudos executivos com sua logo, nº de OS automático, dados do cliente/equipamento, contador e níveis SNMP, checklist de testes, garantia e assinaturas."
+      "title": "Modo Orçamento inteligente (sem blocos vazios nem textos inventados)",
+      "desc": "Em Orçamento, muda título para ORÇAMENTO & DIAGNÓSTICO TÉCNICO, oculta Serviços/Observações vazios, ajusta validade (7 dias) e assinatura para Aprovação do Cliente."
     },
     {
-      "type": "ui",
-      "title": "Prévia A4 ao vivo + cadastro permanente de Logo e WhatsApp",
-      "desc": "Veja a folha pronta em tempo real antes de salvar ou imprimir; cadastre logo (PNG/JPG/WebP), WhatsApp e endereço uma única vez."
+      "type": "new",
+      "title": "Tabela de Peças & Serviços com Valor Total (R$)",
+      "desc": "Lance itens com quantidade e valor unitário com soma automática destacada no PDF A4 e no resumo pronto para WhatsApp."
     },
     {
       "type": "perf",
-      "title": "Salvar, Imprimir e Enviar no WhatsApp em 1 clique",
-      "desc": "PDF leve (~350 KB) salvo em PrintFix-PDFs-Salvos, impressão direta e atalho WhatsApp com resumo da OS; download do app em ~29,1 MB."
+      "title": "Pasta separada e personalizável para Orçamentos + PDF mais limpo",
+      "desc": "Salva orçamentos em Documentos\\PrintFix-Orcamentos (ou na pasta que você escolher), com checklist \"Só marcados\", alturas dinâmicas e sem traços vazios."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
