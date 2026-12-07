@@ -1,25 +1,25 @@
 {
-  "version": "2.2.7",
+  "version": "2.2.8",
   "min_version": "2.0.0",
   "release_date": "2026-12-07",
   "size_mb": 29.0,
-  "headline": "Auto-Update 3× mais leve (87 MB → 29 MB) + Changelog visual com progresso real",
-  "changelog": "PrintFix Pro v2.2.7 — Auto-Update 3x mais leve & Changelog Visual: (1) Auto-Update 66,6% menor e muito mais rápido (87,0 MB para 29,0 MB) e instaladores Setup 46,8% menores (141,5 MB para 75,3 MB) ao remover módulos inutilizados, duplicação de PDFs e adotar compressão LZMA. (2) Novo aviso de atualização com changelog visual em tópicos categorizados (Novo, Melhoria, Visual, Correção) e modal 'Novidades da Versão' em Licença & Config. (3) Progresso real de download em MB, percentual e velocidade (MB/s) durante o Auto-Update.",
+  "headline": "Auto-Update blindado contra erro de DNS/rede + fallback api.github.com (~29 MB)",
+  "changelog": "PrintFix Pro v2.2.8 — Atualização Blindada & Auto-Update Leve (29.0 MB): (1) Corrigido o falso aviso de \"versão mais recente\" quando o PC está offline ou com erro de DNS (Errno 11001) — agora mostra alerta real de conexão. (2) Fallback automático para a API oficial do GitHub (api.github.com) se a rede bloquear raw.githubusercontent.com. (3) Checagem silenciosa periódica a cada 20 minutos com o app aberto, mantendo o executável 3x mais leve e o changelog visual.",
   "changelog_items": [
     {
+      "type": "fix",
+      "title": "Aviso real de falha de internet ou DNS (sem falso positivo)",
+      "desc": "Quando o PC está offline ou com erro de DNS (Errno 11001), exibe alerta claro de conexão em vez de dizer \"versão mais recente\"."
+    },
+    {
       "type": "perf",
-      "title": "Auto-Update 3× mais leve e rápido (87 MB → 29 MB)",
-      "desc": "Removidos módulos inutilizados (numpy/OpenBLAS, PIL AVIF), fim da duplicação de PDFs nos instaladores e compressão LZMA nos Setups (141 MB → 75 MB) mantendo 100% dos recursos."
+      "title": "Fallback automático via api.github.com + Auto-Update leve",
+      "desc": "Se alguma rede bloquear raw.githubusercontent.com, consulta automaticamente api.github.com; download leve de ~29,0 MB com progresso real."
     },
     {
       "type": "new",
-      "title": "Changelog visual bonito e modal \"Novidades da Versão\"",
-      "desc": "Banner de atualização e aba Licença & Config agora mostram as novidades em tópicos organizados por categoria, acessíveis mesmo após atualizar."
-    },
-    {
-      "type": "new",
-      "title": "Progresso real do download (MB / % / velocidade)",
-      "desc": "Acompanhe em tempo real os megabytes baixados, percentual e taxa de transferência durante a atualização automática."
+      "title": "Verificação silenciosa periódica (a cada 20 min)",
+      "desc": "Detecta novas versões automaticamente mesmo quando o PrintFix Pro fica aberto o dia inteiro na bancada."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
