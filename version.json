@@ -1,7 +1,26 @@
 {
-  "version": "2.2.6",
+  "version": "2.2.7",
   "min_version": "2.0.0",
-  "release_date": "2026-12-04",
-  "changelog": "PrintFix Pro v2.2.6 — Correção Windows 11 & Ícone 3D: (1) Layout responsivo redesenhado com Container Queries para telas Windows 11 com escala 125%/150% e notebooks (elimina sobreposição no topo 'PrintFix Pro / Buscar', fim do título vertical em 5 linhas nos painéis e botões de Testes 100% legíveis sem cortes). (2) Sincronização automática do novo ícone 3D Royal Navy nos atalhos da Área de Trabalho, Menu Iniciar, barra de título e barra de tarefas após Auto-Update (limpa o cache antigo do Explorer). (3) Sincronização automática de novos PDFs oficiais (Kit Laser Color Pro) em Testes-PDF após Auto-Update.",
+  "release_date": "2026-12-07",
+  "size_mb": 29.0,
+  "headline": "Auto-Update 3× mais leve (87 MB → 29 MB) + Changelog visual com progresso real",
+  "changelog": "PrintFix Pro v2.2.7 — Auto-Update 3x mais leve & Changelog Visual: (1) Auto-Update 66,6% menor e muito mais rápido (87,0 MB para 29,0 MB) e instaladores Setup 46,8% menores (141,5 MB para 75,3 MB) ao remover módulos inutilizados, duplicação de PDFs e adotar compressão LZMA. (2) Novo aviso de atualização com changelog visual em tópicos categorizados (Novo, Melhoria, Visual, Correção) e modal 'Novidades da Versão' em Licença & Config. (3) Progresso real de download em MB, percentual e velocidade (MB/s) durante o Auto-Update.",
+  "changelog_items": [
+    {
+      "type": "perf",
+      "title": "Auto-Update 3× mais leve e rápido (87 MB → 29 MB)",
+      "desc": "Removidos módulos inutilizados (numpy/OpenBLAS, PIL AVIF), fim da duplicação de PDFs nos instaladores e compressão LZMA nos Setups (141 MB → 75 MB) mantendo 100% dos recursos."
+    },
+    {
+      "type": "new",
+      "title": "Changelog visual bonito e modal \"Novidades da Versão\"",
+      "desc": "Banner de atualização e aba Licença & Config agora mostram as novidades em tópicos organizados por categoria, acessíveis mesmo após atualizar."
+    },
+    {
+      "type": "new",
+      "title": "Progresso real do download (MB / % / velocidade)",
+      "desc": "Acompanhe em tempo real os megabytes baixados, percentual e taxa de transferência durante a atualização automática."
+    }
+  ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
 }
