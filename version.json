@@ -1,20 +1,20 @@
 {
-  "version": "2.4.2",
+  "version": "2.4.3",
   "min_version": "2.0.0",
   "release_date": "2026-12-09",
   "size_mb": 29.8,
-  "headline": "Correção definitiva da lista de impressoras zerada na abertura (race condition WebView2/pywebview)",
-  "changelog": "PrintFix Pro v2.4.2 — Estabilidade na Abertura (29.8 MB): (1) Corrigida definitivamente a race condition do WebView2/pywebview em que window.pywebview.api ainda estava vazio ({}) na abertura a frio, deixando a lista de impressoras em 0 Total e travando o status em \"Verificando portas USB...\". (2) Aguardo contínuo (até 30s) pelos métodos reais da API Python + watchdog de segurança de 15s para o botão Atualizar nunca travar. (3) Blindagem nativa Cython x64 (.pyd) mantida ativa.",
+  "headline": "Atalhos diretos para os Tutoriais Oficiais no YouTube (@phprinter) dentro do PrintFix Pro",
+  "changelog": "PrintFix Pro v2.4.3 — Tutoriais Oficiais Integrados (29.8 MB): (1) Novo botão \"Tutoriais YouTube\" no menu lateral, card dedicado na aba Licença & Config, atalho na janela de Laudo/Orçamento e na busca rápida (Ctrl+K) apontando para o canal PrintFix (@phprinter). (2) Mantém a correção definitiva de carregamento das impressoras na abertura (v2.4.2) e a blindagem nativa Cython x64 (.pyd).",
   "changelog_items": [
     {
-      "type": "fix",
-      "title": "Lista de impressoras sempre carrega automaticamente na 1ª abertura",
-      "desc": "Corrigida a race condition em que window.pywebview.api ainda estava vazio ({}) na abertura a frio, evitando tela zerada em \"Verificando portas USB...\" sem precisar fechar e reabrir."
+      "type": "new",
+      "title": "Botão \"Tutoriais YouTube\" (@phprinter) integrado no PrintFix Pro",
+      "desc": "Acesso em 1 clique no menu lateral, na aba Licença & Config, no modal de Laudo Técnico & Orçamento e via Ctrl+K para assistir às vídeo-aulas oficiais de bancada e reset."
     },
     {
-      "type": "perf",
-      "title": "Botão Atualizar blindado + retentativa automática na inicialização",
-      "desc": "Adicionado aguardo contínuo pela API Python real (até 30s) e watchdog de 15s em loadData() para impedir qualquer trava silenciosa na tela principal."
+      "type": "fix",
+      "title": "Estabilidade na abertura + blindagem Cython x64 mantidas",
+      "desc": "Inclui a correção definitiva da lista de impressoras na abertura a frio (v2.4.2) e os módulos compilados em .pyd nativo."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
