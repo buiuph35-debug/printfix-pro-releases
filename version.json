@@ -1,20 +1,20 @@
 {
-  "version": "2.4.1",
+  "version": "2.4.2",
   "min_version": "2.0.0",
   "release_date": "2026-12-09",
   "size_mb": 29.8,
-  "headline": "Blindagem cirúrgica nativa (Cython x64 .pyd) no núcleo de licença, Laudo PDF e Cartas Laser Color",
-  "changelog": "PrintFix Pro v2.4.1 — Blindagem Nativa Cython x64 (29.8 MB): (1) Núcleo de licenciamento Ed25519 + compatibilidade total com chaves legadas de 4 blocos compilado em binário nativo x64 (.pyd) com segredos ofuscados em memória e zero texto puro no executável. (2) Motores de Laudo PDF (QR Code WhatsApp/Pix) e Cartas Laser Color 300 DPI compilados em .pyd nativo para maior proteção e desempenho sem alterar a interface.",
+  "headline": "Correção definitiva da lista de impressoras zerada na abertura (race condition WebView2/pywebview)",
+  "changelog": "PrintFix Pro v2.4.2 — Estabilidade na Abertura (29.8 MB): (1) Corrigida definitivamente a race condition do WebView2/pywebview em que window.pywebview.api ainda estava vazio ({}) na abertura a frio, deixando a lista de impressoras em 0 Total e travando o status em \"Verificando portas USB...\". (2) Aguardo contínuo (até 30s) pelos métodos reais da API Python + watchdog de segurança de 15s para o botão Atualizar nunca travar. (3) Blindagem nativa Cython x64 (.pyd) mantida ativa.",
   "changelog_items": [
     {
-      "type": "perf",
-      "title": "Núcleo de Licenciamento em código nativo x64 (.pyd)",
-      "desc": "Validação Ed25519, compatibilidade retroativa com chaves legadas de 4 blocos e anti-adulteração compilados em Cython (.pyd) com segredos protegidos em memória nativa."
+      "type": "fix",
+      "title": "Lista de impressoras sempre carrega automaticamente na 1ª abertura",
+      "desc": "Corrigida a race condition em que window.pywebview.api ainda estava vazio ({}) na abertura a frio, evitando tela zerada em \"Verificando portas USB...\" sem precisar fechar e reabrir."
     },
     {
       "type": "perf",
-      "title": "Laudo PDF (QR Code / Pix) e Cartas Laser Color em nativo",
-      "desc": "Motores de renderização A4 compilados em binário nativo x64 (.pyd) mantendo 100% da estabilidade da interface no Windows 7, 8.1, 10 e 11."
+      "title": "Botão Atualizar blindado + retentativa automática na inicialização",
+      "desc": "Adicionado aguardo contínuo pela API Python real (até 30s) e watchdog de 15s em loadData() para impedir qualquer trava silenciosa na tela principal."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
