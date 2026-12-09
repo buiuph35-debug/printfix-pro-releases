@@ -1,30 +1,20 @@
 {
-  "version": "2.4.0",
+  "version": "2.4.1",
   "min_version": "2.0.0",
-  "release_date": "2026-12-07",
-  "size_mb": 29.3,
-  "headline": "Histórico de OS (Orçamento → Laudo em 1 clique), Catálogo Rápido, Desconto/Condições e QR Code Offline (WhatsApp/Pix)",
-  "changelog": "PrintFix Pro v2.4.0 — Central Comercial de Orçamentos & Laudos (29.3 MB): (1) Histórico pesquisável de OS com botão ✅ Converter Orçamento → Laudo em 1 clique puxando cliente, OS, impressora e serviços automaticamente. (2) Catálogo Rápido de Serviços & Preços Favoritos personalizável para inserir itens em 1 clique. (3) Desconto (R$ ou %), Forma de Pagamento e Prazo de Entrega opcionais no Orçamento. (4) QR Code 100% offline no rodapé do PDF para Aprovação no WhatsApp ou Pagamento via Pix (BR Code padrão Banco Central).",
+  "release_date": "2026-12-09",
+  "size_mb": 29.8,
+  "headline": "Blindagem cirúrgica nativa (Cython x64 .pyd) no núcleo de licença, Laudo PDF e Cartas Laser Color",
+  "changelog": "PrintFix Pro v2.4.1 — Blindagem Nativa Cython x64 (29.8 MB): (1) Núcleo de licenciamento Ed25519 + compatibilidade total com chaves legadas de 4 blocos compilado em binário nativo x64 (.pyd) com segredos ofuscados em memória e zero texto puro no executável. (2) Motores de Laudo PDF (QR Code WhatsApp/Pix) e Cartas Laser Color 300 DPI compilados em .pyd nativo para maior proteção e desempenho sem alterar a interface.",
   "changelog_items": [
     {
-      "type": "new",
-      "title": "Histórico pesquisável de OS + Converter Orçamento → Laudo em 1 clique",
-      "desc": "Pesquise orçamentos e laudos por OS, cliente ou impressora e converta um orçamento aprovado em Laudo Final de entrega em 1 clique sem redigitar nada."
+      "type": "perf",
+      "title": "Núcleo de Licenciamento em código nativo x64 (.pyd)",
+      "desc": "Validação Ed25519, compatibilidade retroativa com chaves legadas de 4 blocos e anti-adulteração compilados em Cython (.pyd) com segredos protegidos em memória nativa."
     },
     {
-      "type": "new",
-      "title": "Catálogo Rápido de Serviços & Preços Favoritos (editável)",
-      "desc": "Botões prontos e personalizáveis (Ajuste Mecânico, Cabeçote, Pick-up Roller, Fusor, Driver/Rede) para montar orçamentos no balcão em segundos."
-    },
-    {
-      "type": "new",
-      "title": "Desconto (R$ ou %), Forma de Pagamento e Prazo de Entrega",
-      "desc": "Campos opcionais no orçamento com cálculo automático (Subtotal − Desconto = Total) exibidos de forma limpa no PDF apenas quando preenchidos."
-    },
-    {
-      "type": "new",
-      "title": "QR Code 100% offline no rodapé (WhatsApp ou Pix BR Code)",
-      "desc": "O cliente aponta a câmera do celular para aprovar a OS direto no seu WhatsApp ou pagar via Pix Copia e Cola com sua chave e valor já preenchidos."
+      "type": "perf",
+      "title": "Laudo PDF (QR Code / Pix) e Cartas Laser Color em nativo",
+      "desc": "Motores de renderização A4 compilados em binário nativo x64 (.pyd) mantendo 100% da estabilidade da interface no Windows 7, 8.1, 10 e 11."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
