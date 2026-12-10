@@ -1,20 +1,20 @@
 {
-  "version": "2.4.4",
+  "version": "2.4.5",
   "min_version": "2.0.0",
   "release_date": "2026-12-10",
   "size_mb": 29.8,
-  "headline": "Correção definitiva de folhas de teste A4 em branco em impressoras com \"(Copiar 1)\" no nome",
-  "changelog": "PrintFix Pro v2.4.4 — Correção Crítica nos PDFs de Teste A4 (29.8 MB): (1) Corrigido bug que deixava folhas de teste A4 (Mono, Colorido e Duplex) em branco abaixo do cabeçalho quando o nome da impressora tinha parênteses na posição de corte (ex.: \"HP LaserJet Professional M1212nf MFP (Copiar 1)\"). (2) Escape seguro aplicado em todos os 8 geradores de PDF do sistema + espaço ampliado no cabeçalho para nomes longos (até 48 caracteres).",
+  "headline": "Correção crítica no botão \"Colar\" de ativação de licença + extração automática de chave do WhatsApp",
+  "changelog": "PrintFix Pro v2.4.5 — Correção Crítica na Ativação de Licença (29.8 MB): (1) Corrigido o botão \"Colar\" na tela de ativação que convertia a chave Ed25519 para maiúsculas e gerava falso aviso de \"Chave inválida\". (2) Extração automática de chave mesmo ao colar a mensagem inteira do WhatsApp. (3) Mantém a correção de testes A4 em impressoras com parênteses no nome (v2.4.4).",
   "changelog_items": [
     {
       "type": "fix",
-      "title": "Folhas de teste A4 100% blindadas contra parênteses no nome da impressora",
-      "desc": "Corrigido truncamento antes do escape PDF em Mono, Colorido, Duplex, Rede IP, Limpeza de Fusor, Cilindro OPC, Densidade e Texto Livre — nunca mais sai folha em branco em filas como \"(Copiar 1)\" ou \"(Copy 1)\"."
+      "title": "Botão \"Colar\" de licença 100% corrigido para chaves Ed25519",
+      "desc": "Preserva maiúsculas e minúsculas originais da assinatura Ed25519, ativando imediatamente sem precisar usar Ctrl+V manual."
     },
     {
-      "type": "improve",
-      "title": "Nome completo da impressora no cabeçalho A4 (até 48 caracteres)",
-      "desc": "Ampliado o limite de caracteres do campo IMPRESSORA nos testes A4 para exibir modelos longos por completo."
+      "type": "new",
+      "title": "Colar mensagem inteira do WhatsApp funciona automaticamente",
+      "desc": "Se o cliente copiar toda a mensagem de envio de licença no WhatsApp e colar no PrintFix Pro, o sistema extrai a chave correta sozinho."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
