@@ -1,20 +1,20 @@
 {
-  "version": "2.4.3",
+  "version": "2.4.4",
   "min_version": "2.0.0",
-  "release_date": "2026-12-09",
+  "release_date": "2026-12-10",
   "size_mb": 29.8,
-  "headline": "Atalhos diretos para os Tutoriais Oficiais no YouTube (@phprinter) dentro do PrintFix Pro",
-  "changelog": "PrintFix Pro v2.4.3 — Tutoriais Oficiais Integrados (29.8 MB): (1) Novo botão \"Tutoriais YouTube\" no menu lateral, card dedicado na aba Licença & Config, atalho na janela de Laudo/Orçamento e na busca rápida (Ctrl+K) apontando para o canal PrintFix (@phprinter). (2) Mantém a correção definitiva de carregamento das impressoras na abertura (v2.4.2) e a blindagem nativa Cython x64 (.pyd).",
+  "headline": "Correção definitiva de folhas de teste A4 em branco em impressoras com \"(Copiar 1)\" no nome",
+  "changelog": "PrintFix Pro v2.4.4 — Correção Crítica nos PDFs de Teste A4 (29.8 MB): (1) Corrigido bug que deixava folhas de teste A4 (Mono, Colorido e Duplex) em branco abaixo do cabeçalho quando o nome da impressora tinha parênteses na posição de corte (ex.: \"HP LaserJet Professional M1212nf MFP (Copiar 1)\"). (2) Escape seguro aplicado em todos os 8 geradores de PDF do sistema + espaço ampliado no cabeçalho para nomes longos (até 48 caracteres).",
   "changelog_items": [
     {
-      "type": "new",
-      "title": "Botão \"Tutoriais YouTube\" (@phprinter) integrado no PrintFix Pro",
-      "desc": "Acesso em 1 clique no menu lateral, na aba Licença & Config, no modal de Laudo Técnico & Orçamento e via Ctrl+K para assistir às vídeo-aulas oficiais de bancada e reset."
+      "type": "fix",
+      "title": "Folhas de teste A4 100% blindadas contra parênteses no nome da impressora",
+      "desc": "Corrigido truncamento antes do escape PDF em Mono, Colorido, Duplex, Rede IP, Limpeza de Fusor, Cilindro OPC, Densidade e Texto Livre — nunca mais sai folha em branco em filas como \"(Copiar 1)\" ou \"(Copy 1)\"."
     },
     {
-      "type": "fix",
-      "title": "Estabilidade na abertura + blindagem Cython x64 mantidas",
-      "desc": "Inclui a correção definitiva da lista de impressoras na abertura a frio (v2.4.2) e os módulos compilados em .pyd nativo."
+      "type": "improve",
+      "title": "Nome completo da impressora no cabeçalho A4 (até 48 caracteres)",
+      "desc": "Ampliado o limite de caracteres do campo IMPRESSORA nos testes A4 para exibir modelos longos por completo."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
