@@ -1,20 +1,15 @@
 {
-  "version": "2.4.5",
+  "version": "2.4.6",
   "min_version": "2.0.0",
   "release_date": "2026-12-10",
   "size_mb": 29.8,
-  "headline": "Correção crítica no botão \"Colar\" de ativação de licença + extração automática de chave do WhatsApp",
-  "changelog": "PrintFix Pro v2.4.5 — Correção Crítica na Ativação de Licença (29.8 MB): (1) Corrigido o botão \"Colar\" na tela de ativação que convertia a chave Ed25519 para maiúsculas e gerava falso aviso de \"Chave inválida\". (2) Extração automática de chave mesmo ao colar a mensagem inteira do WhatsApp. (3) Mantém a correção de testes A4 em impressoras com parênteses no nome (v2.4.4).",
+  "headline": "2.4.6",
+  "changelog": "PrintFix Pro v2.4.6 — 2.4.6",
   "changelog_items": [
     {
-      "type": "fix",
-      "title": "Botão \"Colar\" de licença 100% corrigido para chaves Ed25519",
-      "desc": "Preserva maiúsculas e minúsculas originais da assinatura Ed25519, ativando imediatamente sem precisar usar Ctrl+V manual."
-    },
-    {
-      "type": "new",
-      "title": "Colar mensagem inteira do WhatsApp funciona automaticamente",
-      "desc": "Se o cliente copiar toda a mensagem de envio de licença no WhatsApp e colar no PrintFix Pro, o sistema extrai a chave correta sozinho."
+      "type": "improve",
+      "title": "2.4.6",
+      "desc": "Atualização oficial PrintFix Pro v2.4.6."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
