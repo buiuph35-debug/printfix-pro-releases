@@ -1,15 +1,25 @@
 {
-  "version": "2.4.8",
+  "version": "2.4.9",
   "min_version": "2.0.0",
   "release_date": "2026-12-14",
   "size_mb": 29.8,
-  "headline": "Canal oficial do YouTube atualizado para @printfixproreset em todos os botões e atalhos",
-  "changelog": "PrintFix Pro v2.4.8 — Canal Oficial @printfixproreset (29.8 MB): Todos os botões do YouTube (botão pulsante do topo, menu lateral, aba Licença & Config, Laudo PDF e Ctrl+K) atualizados para https://www.youtube.com/@printfixproreset?sub_confirmation=1. Mantém o painel lateral retrátil + Acesso Rápido com Ocultar (v2.4.7), botão Colar corrigido (v2.4.5) e PDFs A4 blindados (v2.4.4).",
+  "headline": "Nova tela de Laudo e Orçamento: mais rápida, limpa e com Zoom A4 em tela cheia",
+  "changelog": "PrintFix Pro v2.4.9 — Nova tela de Laudo & Orçamento (29.8 MB): Seção da Assistência recolhível automaticamente em 1 linha, seletor de tipo de documento colorido no topo, Prévia A4 com Zoom (Ajustar / 100% / Ampliar em tela cheia 960 px), botão + Nova OS e chips de Frases Prontas para Defeitos e Serviços.",
   "changelog_items": [
     {
-      "type": "improve",
-      "title": "Link oficial do YouTube atualizado para @printfixproreset",
-      "desc": "Botão YouTube do topo, atalho lateral, Licença & Config, Laudo PDF e Busca Rápida abrem youtube.com/@printfixproreset?sub_confirmation=1."
+      "type": "new",
+      "title": "Seção da Assistência recolhível + Modo no topo",
+      "desc": "Quando já configurada, a Assistência vira uma barra compacta de 1 linha (Logo, Nome, Tel, Pix ✓ e Editar), e o seletor Aprovado/Orçamento/Aguardando/Necessita Peça fica em destaque no topo."
+    },
+    {
+      "type": "new",
+      "title": "Prévia A4 com Zoom (Ajustar / 100% / 🔍 Ampliar) em 960 px",
+      "desc": "Confira valores, telefone e texto da folha A4 em tela cheia nítida antes de salvar ou enviar no WhatsApp."
+    },
+    {
+      "type": "new",
+      "title": "Botão + Nova OS e Frases Prontas em 1 clique",
+      "desc": "Inicie a próxima OS limpando apenas o cliente/itens (mantendo logo e assistência) e preencha Defeitos e Serviços com chips rápidos clicáveis."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
