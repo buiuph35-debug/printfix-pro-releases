@@ -1,68 +1,113 @@
-========================================================================
-  PRINTFIX PRO — CONTRATO DE LICENÇA DE SOFTWARE PROPRIETÁRIO (EULA)
-  PROPRIETARY COMMERCIAL SOFTWARE LICENSE — ALL RIGHTS RESERVED
-========================================================================
-
-Copyright (c) 2026 PrintFix Pro (PH Printer).
-Todos os direitos reservados. / All rights reserved.
+================================================================================
+CONTRATO DE LICENÇA DE USO DE SOFTWARE COMERCIAL (EULA) — PRINTFIX PRO
+PROPRIETARY COMMERCIAL SOFTWARE LICENSE — ALL RIGHTS RESERVED
+================================================================================
+PrintFix Pro — Central de Diagnóstico, Reset USB, Drivers, Testes A4 & Laudos PDF
+Copyright © 2026 PrintFix — Paulo Henrique (PH).
+Todos os direitos reservados (All Rights Reserved).
 
 Canais e links oficiais:
 - Site oficial:        https://printfixproreset.netlify.app
 - Canal no YouTube:    https://www.youtube.com/@printfixproreset
 - Atualizações (EXE):  https://github.com/buiuph35-debug/printfix-pro-releases
 
-------------------------------------------------------------------------
-TERMOS DE USO E LICENCIAMENTO (PORTUGUÊS - BRASIL)
-------------------------------------------------------------------------
+Leia atentamente os termos abaixo antes de instalar ou utilizar o PrintFix Pro.
+Ao instalar, abrir ou ativar uma chave de licença deste programa, você concorda
+integralmente com as condições deste Contrato.
 
-1. PROPRIEDADE E DIREITOS AUTORAIS
-   O software PrintFix Pro (incluindo seus executáveis, interface,
-   módulos nativos protegidos, modelos de laudos, gráficos de teste e
-   identidade visual) é propriedade intelectual exclusiva de PrintFix Pro
-   (PH Printer), protegido pela legislação brasileira e tratados
-   internacionais de direitos autorais (Lei nº 9.609/1998 e Lei nº 9.610/1998).
-   Este software NÃO é código aberto (open source).
+--------------------------------------------------------------------------------
+1. PROPRIEDADE INTELECTUAL E LICENCIAMENTO
+--------------------------------------------------------------------------------
+O software PrintFix Pro, incluindo código-fonte, executáveis, módulos nativos
+protegidos (.pyd), interface visual, modelos de laudos/orçamentos em PDF,
+gráficos de teste técnico A4 e documentação integrada, é um produto comercial
+proprietário de autoria exclusiva de Paulo Henrique (PrintFix). Este software
+NÃO é de código aberto (open-source) e NÃO é de distribuição gratuita livre.
 
-2. CONCESSÃO DE LICENÇA DE USO
-   - Avaliação Gratuita: é concedida uma licença temporária de avaliação
-     de 7 (sete) dias corridos por computador.
-   - Licença Paga (30, 60, 90 dias, Anual ou Vitalícia): após a ativação
-     por chave criptográfica oficial, o licenciado recebe o direito pessoal,
-     intransferível e não exclusivo de utilizar o PrintFix Pro em
-     1 (um) único computador identificado pelo seu código HWID físico.
+--------------------------------------------------------------------------------
+2. MODALIDADES DE LICENÇA E VÍNCULO POR COMPUTADOR (HARDWARE ID)
+--------------------------------------------------------------------------------
+- Avaliação Gratuita (Trial de 7 dias): Uso temporário apenas para testes na
+  bancada durante 7 (sete) dias corridos a partir da primeira execução.
+- Planos Comerciais por Prazo (30, 60, 90 ou 365 dias): Pagamento único pelo
+  período contratado (sem cobrança recorrente automática). Após o vencimento,
+  as funções exclusivas ficam bloqueadas até a renovação.
+- Plano Comercial Vitalício (PRO): Direito de uso contínuo nesta máquina
+  enquanto o mesmo Hardware ID (HWID) estiver ativo.
+- Cada chave de ativação é pessoal, intransferível e vinculada criptograficamente
+  ao Hardware ID de 1 (um) único computador. Formatação simples ou troca de peças
+  críticas (placa-mãe/disco) pode gerar novo Hardware ID, devendo o titular
+  solicitar avaliação de suporte pelo canal oficial.
 
+--------------------------------------------------------------------------------
 3. RESTRIÇÕES DE USO (EXPRESSAMENTE PROIBIDO)
-   Sem autorização prévia e por escrito do titular, é expressamente proibido:
-   a) Copiar, distribuir, publicar, hospedar, sublicenciar, alugar ou
-      revender o software, suas chaves de ativação ou instaladores a
-      terceiros;
-   b) Utilizar uma mesma licença simultaneamente em múltiplos computadores
-      ou tentar burlar a verificação de HWID, data/hora do sistema ou
-      assinatura criptográfica;
-   c) Descompilar, desmontar, extrair bytecode/código-fonte ou realizar
-      engenharia reversa dos executáveis e módulos nativos compilados (.pyd);
-   d) Remover avisos de direitos autorais, marcas ou identidade do PrintFix Pro.
+--------------------------------------------------------------------------------
+Sem autorização prévia e por escrito do titular, é expressamente proibido ao
+usuário ou a terceiros:
+a) Copiar, alugar, sublicenciar, publicar, revender chaves ou redistribuir o
+   software e seus instaladores a terceiros;
+b) Compartilhar chaves privadas, arquivos de licença ou tentar utilizar a mesma
+   ativação em mais de um computador simultaneamente;
+c) Realizar engenharia reversa, descompilação, desmontagem, extração de
+   bytecode/código-fonte, modificação dos executáveis/módulos nativos (.pyd) ou
+   adulteração do relógio/licenciamento para burlar travas comerciais;
+d) Remover avisos de direitos autorais, marcas ou identidade do PrintFix Pro.
 
-4. ATUALIZAÇÕES AUTOMÁTICAS E DADOS DA ASSISTÊNCIA
-   As atualizações oficiais distribuídas por este repositório preservam as
-   configurações, histórico e licença ativa do usuário, desde que obtidas
-   diretamente pelos canais oficiais do PrintFix Pro.
+--------------------------------------------------------------------------------
+4. RESPONSABILIDADE TÉCNICA NA BANCADA (SPOOLER, DRIVERS, USB & LAUDOS)
+--------------------------------------------------------------------------------
+O PrintFix Pro executa rotinas administrativas no Windows (gestão do Spooler de
+Impressão, limpeza de filas/portas USB ociosas, diagnóstico SNMP, envio de
+páginas de teste A4/etiquetas/purga CMYK e emissão de laudos e orçamentos PDF).
+O usuário declara ciência de que:
+- A execução correta dos comandos de manutenção, limpeza de cabeçote, remoção de
+  drivers ou ciclos programados em cada impressora é de responsabilidade do
+  técnico ou operador responsável pela bancada;
+- O conteúdo comercial, valores, prazos e garantias preenchidos nos Laudos e
+  Orçamentos PDF são de exclusiva responsabilidade da assistência técnica
+  emissora.
 
-5. GARANTIA E RESPONSABILIDADE
-   O software é fornecido "no estado em que se encontra" (AS IS), como
-   ferramenta auxiliar de diagnóstico, manutenção de fila/spooler e
-   emissão de laudos técnicos em bancada. O uso correto dos comandos de
-   impressão e limpeza em cada equipamento é de responsabilidade do
-   técnico ou operador.
+--------------------------------------------------------------------------------
+5. ISENÇÃO DE GARANTIAS E MARCAS DE TERCEIROS
+--------------------------------------------------------------------------------
+O software é fornecido "NO ESTADO EM QUE SE ENCONTRA" (AS IS), como ferramenta
+auxiliar de bancada e assistência técnica. HP, Epson, EcoTank, Canon, MegaTank,
+Brother, Samsung, Ricoh, Xerox, Lexmark, Zebra, Elgin, Bematech e Windows são
+marcas registradas de seus respectivos proprietários; o PrintFix Pro é uma
+ferramenta independente de assistência técnica, sem vínculo oficial com os
+fabricantes. O autor não se responsabiliza por danos físicos preexistentes em
+cabeçotes, placas lógicas, fusores, motores ou falhas elétricas ocorridas na
+bancada.
 
-------------------------------------------------------------------------
+--------------------------------------------------------------------------------
+6. ATUALIZAÇÕES AUTOMÁTICAS E SUPORTE OFICIAL
+--------------------------------------------------------------------------------
+As atualizações oficiais distribuídas por este repositório preservam as
+configurações, logo, histórico de OS e licença ativa do usuário, desde que
+obtidas diretamente pelos canais oficiais do PrintFix Pro. Dúvidas, renovações
+e suporte técnico são atendidos pelo WhatsApp oficial informado dentro da tela
+de Licença do aplicativo e pelo canal oficial no YouTube:
+https://www.youtube.com/@printfixproreset
+
+--------------------------------------------------------------------------------
+7. LEGISLAÇÃO APLICÁVEL
+--------------------------------------------------------------------------------
+Este Contrato é regido pelas leis da República Federativa do Brasil, em especial
+pela Lei nº 9.609/1998 (Lei de Software) e pela Lei nº 9.610/1998 (Direitos
+Autorais).
+
+--------------------------------------------------------------------------------
 ENGLISH NOTICE (ALL RIGHTS RESERVED)
-------------------------------------------------------------------------
-Copyright (c) 2026 PrintFix Pro (PH Printer). All rights reserved.
+--------------------------------------------------------------------------------
+Copyright © 2026 PrintFix — Paulo Henrique (PH). All rights reserved.
 
-PrintFix Pro is proprietary commercial software, NOT open source.
-You may not copy, redistribute, resell, share license keys, reverse-engineer,
-decompile, or modify any executable or native module (.pyd) distributed
-in this repository without express written permission from the copyright
-holder. Each license key is valid strictly for one (1) machine (HWID).
-========================================================================
+PrintFix Pro is proprietary commercial software, NOT open source. You may not
+copy, redistribute, resell, share license keys, reverse-engineer, decompile, or
+modify any executable or compiled native module (.pyd) distributed in this
+repository without express written permission from the copyright holder. Each
+license key is valid strictly for one (1) machine (Hardware ID). All third-party
+printer and operating system trademarks belong to their respective owners.
+
+================================================================================
+Copyright © 2026 PrintFix — Paulo Henrique (PH). Todos os direitos reservados.
+================================================================================
