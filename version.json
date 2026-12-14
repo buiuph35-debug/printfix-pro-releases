@@ -1,15 +1,20 @@
 {
-  "version": "2.4.6",
+  "version": "2.4.7",
   "min_version": "2.0.0",
-  "release_date": "2026-12-10",
+  "release_date": "2026-12-14",
   "size_mb": 29.8,
-  "headline": "2.4.6",
-  "changelog": "PrintFix Pro v2.4.6 — 2.4.6",
+  "headline": "Painel lateral retrátil (Ocultar inteiro ou só Acesso Rápido) + Botão YouTube pulsante no topo",
+  "changelog": "PrintFix Pro v2.4.7 — Painel Lateral Retrátil & YouTube em Destaque (29.8 MB): (1) Novo botão « Ocultar no menu lateral e ícone no canto superior esquerdo (Ctrl+B) para recolher/expandir toda a barra lateral, além de botão Ocultar/Mostrar separado apenas para o Acesso Rápido. (2) Botão oficial vermelho do YouTube pulsante na barra superior e ícones oficiais nos atalhos apontando para inscrição no canal @phprinter. (3) Inclui todas as correções de ativação (v2.4.5) e PDFs A4 (v2.4.4).",
   "changelog_items": [
     {
-      "type": "improve",
-      "title": "2.4.6",
-      "desc": "Atualização oficial PrintFix Pro v2.4.6."
+      "type": "ui",
+      "title": "Ocultar / Mostrar Painel Lateral inteiro ou só o Acesso Rápido (Ctrl+B)",
+      "desc": "Ganhe espaço total na área das impressoras recolhendo a barra lateral inteira ou ocultando apenas o Acesso Rápido, com preferência salva automaticamente."
+    },
+    {
+      "type": "new",
+      "title": "Botão oficial do YouTube pulsante na barra superior (Inscreva-se)",
+      "desc": "Botão vermelho de alto contraste com pulso suave no topo e ícones oficiais nos atalhos para o cliente se inscrever e assistir às vídeo-aulas (@phprinter)."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
