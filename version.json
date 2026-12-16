@@ -1,25 +1,25 @@
 {
-  "version": "2.4.9",
+  "version": "2.4.10",
   "min_version": "2.0.0",
-  "release_date": "2026-12-14",
+  "release_date": "2026-12-16",
   "size_mb": 29.8,
-  "headline": "Nova tela de Laudo e Orçamento: mais rápida, limpa e com Zoom A4 em tela cheia",
-  "changelog": "PrintFix Pro v2.4.9 — Nova tela de Laudo & Orçamento (29.8 MB): Seção da Assistência recolhível automaticamente em 1 linha, seletor de tipo de documento colorido no topo, Prévia A4 com Zoom (Ajustar / 100% / Ampliar em tela cheia 960 px), botão + Nova OS e chips de Frases Prontas para Defeitos e Serviços.",
+  "headline": "Limpeza Profunda blindada contra travamentos (anti-deadlock WMI/Spooler + atalhos rápidos)",
+  "changelog": "PrintFix Pro v2.4.10 — Limpeza Profunda Anti-Travamento (29.8 MB): Timeout rígido com fallback instantâneo no Registro em consultas WMI/Spooler/PnP/pnputil (resolve travamento de 10+ min em PCs com 50+ filas Epson), busca de atalhos sem recursão no Desktop/rede offline, progresso em tempo real desde o 1º segundo, Watchdog de segurança e logs da limpeza incluídos no Pacote de Suporte ZIP.",
   "changelog_items": [
     {
-      "type": "new",
-      "title": "Seção da Assistência recolhível + Modo no topo",
-      "desc": "Quando já configurada, a Assistência vira uma barra compacta de 1 linha (Logo, Nome, Tel, Pix ✓ e Editar), e o seletor Aprovado/Orçamento/Aguardando/Necessita Peça fica em destaque no topo."
+      "type": "fix",
+      "title": "Eliminado travamento na Limpeza Profunda em PCs com 40–80+ portas USB",
+      "desc": "Consultas WMI/CIM/PrintManagement e pnputil agora têm timeout rígido (6–12s) com leitura direta e instantânea do Registro do Windows se o Spooler estiver travado."
     },
     {
-      "type": "new",
-      "title": "Prévia A4 com Zoom (Ajustar / 100% / 🔍 Ampliar) em 960 px",
-      "desc": "Confira valores, telefone e texto da folha A4 em tela cheia nítida antes de salvar ou enviar no WhatsApp."
+      "type": "fix",
+      "title": "Varredura de atalhos 10× mais rápida (sem travar em Desktop cheio ou rede offline)",
+      "desc": "Removida a busca recursiva em pastas da Área de Trabalho e atalhos de rede offline, com limite de segurança de 5 segundos."
     },
     {
-      "type": "new",
-      "title": "Botão + Nova OS e Frases Prontas em 1 clique",
-      "desc": "Inicie a próxima OS limpando apenas o cliente/itens (mantendo logo e assistência) e preencha Defeitos e Serviços com chips rápidos clicáveis."
+      "type": "improve",
+      "title": "Progresso em tempo real desde o 1º segundo + Watchdog + Log no Suporte ZIP",
+      "desc": "Acompanhamento imediato da Fase 1, proteção anti-travamento que sempre religa o Spooler e inclusão automática dos logs de limpeza no Pacote de Suporte."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
