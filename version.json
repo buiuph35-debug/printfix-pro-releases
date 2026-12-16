@@ -1,25 +1,25 @@
 {
-  "version": "2.4.10",
+  "version": "2.4.11",
   "min_version": "2.0.0",
   "release_date": "2026-12-16",
   "size_mb": 29.8,
-  "headline": "Limpeza Profunda blindada contra travamentos (anti-deadlock WMI/Spooler + atalhos rápidos)",
-  "changelog": "PrintFix Pro v2.4.10 — Limpeza Profunda Anti-Travamento (29.8 MB): Timeout rígido com fallback instantâneo no Registro em consultas WMI/Spooler/PnP/pnputil (resolve travamento de 10+ min em PCs com 50+ filas Epson), busca de atalhos sem recursão no Desktop/rede offline, progresso em tempo real desde o 1º segundo, Watchdog de segurança e logs da limpeza incluídos no Pacote de Suporte ZIP.",
+  "headline": "Nova Bancada de Teste de Estresse em 2 colunas + Rede/IP (Ping/SNMP) + Relatório PDF A4",
+  "changelog": "PrintFix Pro v2.4.11 — Nova Bancada de Estresse + Rede/IP + Relatório PDF (29.8 MB): Novo layout moderno em 2 colunas com grade 3x3 de perfis e 4 cards de telemetria ao vivo, novo perfil Rede/IP com validação de Ping (porta 9100) e contador SNMP real a cada ciclo, geração em 1 clique de Certificado/Relatório A4 em PDF com Logo da assistência e integração direta (Jogar no Laudo).",
   "changelog_items": [
     {
-      "type": "fix",
-      "title": "Eliminado travamento na Limpeza Profunda em PCs com 40–80+ portas USB",
-      "desc": "Consultas WMI/CIM/PrintManagement e pnputil agora têm timeout rígido (6–12s) com leitura direta e instantânea do Registro do Windows se o Spooler estiver travado."
+      "type": "new",
+      "title": "Certificado / Relatório PDF A4 do Teste de Estresse com sua Logo",
+      "desc": "Gere em 1 clique um PDF executivo comprovando ciclos, folhas impressas, tempo em bancada, taxa de aprovação, Ping/SNMP e tabela cronológica completa."
     },
     {
-      "type": "fix",
-      "title": "Varredura de atalhos 10× mais rápida (sem travar em Desktop cheio ou rede offline)",
-      "desc": "Removida a busca recursiva em pastas da Área de Trabalho e atalhos de rede offline, com limite de segurança de 5 segundos."
+      "type": "new",
+      "title": "Novo perfil 🌐 Rede / IP + Botão 📋 Jogar no Laudo",
+      "desc": "Teste estabilidade de impressoras TCP/IP medindo latência da porta 9100 e contador SNMP real a cada ciclo, e envie o resumo em 1 clique para o Laudo Técnico."
     },
     {
       "type": "improve",
-      "title": "Progresso em tempo real desde o 1º segundo + Watchdog + Log no Suporte ZIP",
-      "desc": "Acompanhamento imediato da Fase 1, proteção anti-travamento que sempre religa o Spooler e inclusão automática dos logs de limpeza no Pacote de Suporte."
+      "title": "Layout moderno em 2 colunas com telemetria ao vivo",
+      "desc": "Grade 3×3 uniforme de perfis, 4 cards de acompanhamento ao vivo (Ciclos, Folhas, Duração e Aprovação) e registro de disparos amplo sem precisar rolar."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
