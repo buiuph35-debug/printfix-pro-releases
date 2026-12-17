@@ -1,30 +1,20 @@
 {
-  "version": "2.4.12",
+  "version": "2.4.13",
   "min_version": "2.0.0",
   "release_date": "2026-12-17",
   "size_mb": 29.9,
-  "headline": "Teste A4 Só de Textos (24pt a 3.5pt), Nova Tela A4 em 2 Colunas, Alerta de PC Sobrecarregado e Blindagem de Segurança",
-  "changelog": "PrintFix Pro v2.4.12 — Novo Teste A4 Só de Textos (Preto Econômico 100% K e 4 Cores CMYK de 24pt até 3.5pt), nova tela Teste Técnico A4 em 2 colunas (grade 3×2), Alerta Inteligente de PC Sobrecarregado (USB015+/duplicadas/filas presas) e 13 melhorias de segurança e estabilidade (licenciamento Cython anti-reuso/anti-relógio, Auto-Update HTTPS verificado, preservação de impressoras de rede e portas USB irmãs).",
+  "headline": "Blindagem Máxima de Licenciamento (100% Ed25519 + Trava no Backend Python)",
+  "changelog": "PrintFix Pro v2.4.13 — Blindagem Máxima de Licenciamento: ativação 100% em criptografia assimétrica Ed25519 no núcleo nativo Cython (.pyd) com desativação do formato antigo HMAC de 4 blocos, além de trava de licença reforçada diretamente no backend Python (mantendo 7 dias de avaliação gratuita, clientes ativos, ativação, atualização e suporte intactos).",
   "changelog_items": [
     {
-      "type": "new",
-      "title": "Novo Teste A4 📝 Só de Textos (Preto 100% K e 4 Cores CMYK)",
-      "desc": "Escala progressiva com 14 tamanhos de letra (24pt até 3.5pt), alinhamento bidirecional, texto corrido, boleto/bula e tamanhos em 4 cores CMYK sem chapados — também no Ciclo Programado."
-    },
-    {
-      "type": "improve",
-      "title": "Nova Tela do Teste Técnico A4 em 2 Colunas (grade 3×2 limpa)",
-      "desc": "Layout organizado com cards uniformes, barra recolhível de Assistência/Técnico, O.S. + SNMP alinhados e rodapé em 1 linha."
-    },
-    {
-      "type": "new",
-      "title": "🩺 Alerta Inteligente de PC Sobrecarregado",
-      "desc": "Avisa automaticamente sobre USB015+/USB030+, cópias duplicadas e filas presas/em erro com botões de 1 clique para destravar ou resetar USB001."
+      "type": "fix",
+      "title": "Ativação 100% em Ed25519 no núcleo nativo Cython (.pyd)",
+      "desc": "Formato legado HMAC de 4 blocos desativado para novas ativações; licenças já ativas continuam funcionando normalmente."
     },
     {
       "type": "fix",
-      "title": "Auditoria de Segurança & Estabilidade (13 melhorias)",
-      "desc": "Blindagem Cython anti-reuso e anti-relógio, Auto-Update HTTPS verificado sem fechar Teams/Outlook, agendamento semanal preservando impressoras de rede e reset individual preservando portas USB irmãs."
+      "title": "Trava de licença reforçada também no backend Python",
+      "desc": "Camada dupla de proteção nas funções operacionais do PrintFix Pro (preservando avaliação gratuita de 7 dias, clientes ativos, atualização e suporte)."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
