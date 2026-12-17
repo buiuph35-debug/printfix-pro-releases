@@ -1,25 +1,30 @@
 {
-  "version": "2.4.11",
+  "version": "2.4.12",
   "min_version": "2.0.0",
-  "release_date": "2026-12-16",
-  "size_mb": 29.8,
-  "headline": "Nova Bancada de Teste de Estresse em 2 colunas + Rede/IP (Ping/SNMP) + Relatório PDF A4",
-  "changelog": "PrintFix Pro v2.4.11 — Nova Bancada de Estresse + Rede/IP + Relatório PDF (29.8 MB): Novo layout moderno em 2 colunas com grade 3x3 de perfis e 4 cards de telemetria ao vivo, novo perfil Rede/IP com validação de Ping (porta 9100) e contador SNMP real a cada ciclo, geração em 1 clique de Certificado/Relatório A4 em PDF com Logo da assistência e integração direta (Jogar no Laudo).",
+  "release_date": "2026-12-17",
+  "size_mb": 29.9,
+  "headline": "Teste A4 Só de Textos (24pt a 3.5pt), Nova Tela A4 em 2 Colunas, Alerta de PC Sobrecarregado e Blindagem de Segurança",
+  "changelog": "PrintFix Pro v2.4.12 — Novo Teste A4 Só de Textos (Preto Econômico 100% K e 4 Cores CMYK de 24pt até 3.5pt), nova tela Teste Técnico A4 em 2 colunas (grade 3×2), Alerta Inteligente de PC Sobrecarregado (USB015+/duplicadas/filas presas) e 13 melhorias de segurança e estabilidade (licenciamento Cython anti-reuso/anti-relógio, Auto-Update HTTPS verificado, preservação de impressoras de rede e portas USB irmãs).",
   "changelog_items": [
     {
       "type": "new",
-      "title": "Certificado / Relatório PDF A4 do Teste de Estresse com sua Logo",
-      "desc": "Gere em 1 clique um PDF executivo comprovando ciclos, folhas impressas, tempo em bancada, taxa de aprovação, Ping/SNMP e tabela cronológica completa."
-    },
-    {
-      "type": "new",
-      "title": "Novo perfil 🌐 Rede / IP + Botão 📋 Jogar no Laudo",
-      "desc": "Teste estabilidade de impressoras TCP/IP medindo latência da porta 9100 e contador SNMP real a cada ciclo, e envie o resumo em 1 clique para o Laudo Técnico."
+      "title": "Novo Teste A4 📝 Só de Textos (Preto 100% K e 4 Cores CMYK)",
+      "desc": "Escala progressiva com 14 tamanhos de letra (24pt até 3.5pt), alinhamento bidirecional, texto corrido, boleto/bula e tamanhos em 4 cores CMYK sem chapados — também no Ciclo Programado."
     },
     {
       "type": "improve",
-      "title": "Layout moderno em 2 colunas com telemetria ao vivo",
-      "desc": "Grade 3×3 uniforme de perfis, 4 cards de acompanhamento ao vivo (Ciclos, Folhas, Duração e Aprovação) e registro de disparos amplo sem precisar rolar."
+      "title": "Nova Tela do Teste Técnico A4 em 2 Colunas (grade 3×2 limpa)",
+      "desc": "Layout organizado com cards uniformes, barra recolhível de Assistência/Técnico, O.S. + SNMP alinhados e rodapé em 1 linha."
+    },
+    {
+      "type": "new",
+      "title": "🩺 Alerta Inteligente de PC Sobrecarregado",
+      "desc": "Avisa automaticamente sobre USB015+/USB030+, cópias duplicadas e filas presas/em erro com botões de 1 clique para destravar ou resetar USB001."
+    },
+    {
+      "type": "fix",
+      "title": "Auditoria de Segurança & Estabilidade (13 melhorias)",
+      "desc": "Blindagem Cython anti-reuso e anti-relógio, Auto-Update HTTPS verificado sem fechar Teams/Outlook, agendamento semanal preservando impressoras de rede e reset individual preservando portas USB irmãs."
     }
   ],
   "download_url": "https://github.com/buiuph35-debug/printfix-pro-releases/releases/latest/download/PrintFix-Pro.exe"
